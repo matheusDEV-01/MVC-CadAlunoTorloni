@@ -1,0 +1,14 @@
+@model List<CadAlunoTorloni.Models.Fruta>
+
+<h1>Página de Fruta</h1>
+
+@foreach (var fruta in Model)
+{
+    <p>
+        Id: @fruta.Id,
+        Nome: @fruta.Nome,
+        Cor: @fruta.Cor,
+        Categoria: @fruta.Categoria,
+
+    </p>
+}
